@@ -10,6 +10,7 @@ jobs:
   bootstrap:
     name: Create Firebase Hosting sites for ROUTE-01 to ROUTE-05
     runs-on: ubuntu-latest
+    environment: production
 
     steps:
       - name: Validate shared Firebase configuration
