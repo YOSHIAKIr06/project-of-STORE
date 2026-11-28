@@ -1,8 +1,8 @@
 {
-  "request_id": "bootstrap",
-  "target": "production",
-  "requested_at": null,
-  "requested_by": "bootstrap",
-  "source_commit": null,
-  "note": "This file is updated only when a Firebase production deployment is explicitly requested."
+    "request_id":  "2f376fef-d11d-4c1e-b8df-2ca3206cc50d",
+    "target":  "production",
+    "requested_at":  "2026-11-28T16:33:41.4545490Z",
+    "requested_by":  "local-migration",
+    "source_commit":  null,
+    "note":  "Deploy STORE v0.7.15 with original HTML and all referenced assets."
 }
